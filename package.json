@@ -1,0 +1,15 @@
+{
+  "name": "github-code-auditor-netlify",
+  "version": "1.0.0",
+  "description": "GitHub Code Auditor adaptado para Netlify",
+  "scripts": {
+    "build": "echo 'Nenhum passo de build para arquivos estáticos, mas o Netlify construirá as funções.'"
+  },
+  "dependencies": {
+    "@google/genai": "^1.28.0"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^2.0.0",
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,5 @@
+
+{
+  "name": "GitHub Code Auditor",
+  "description": "An application that connects to a public GitHub repository, fetches code from a selected file, and uses Gemini to automatically analyze for errors and suggest improvements."
+}
